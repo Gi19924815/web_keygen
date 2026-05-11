@@ -6,7 +6,7 @@ import datetime
 # 🔒 核心安全配置区
 # ========================================================
 # 1. 您的网页访问密码（请务必改成一个您记得住的密码）
-WEB_PASSWORD = "laoying_admin_888" 
+WEB_PASSWORD = "admin888" 
 
 # 2. 必须和您桌面客户端 app.py 里一模一样的盐值！
 SECRET_SALT = "LAOYING_EARTH_PRO_2026"
@@ -59,7 +59,7 @@ def generate_key(machine_code, duration_type):
     return final_key, target_date
 
 # --- 网页界面设计 ---
-st.title("🚀 GE 电影级航线 - 订阅制发卡中心")
+st.title("🚀 GE 一键生成线路轨迹 - 订阅制发卡中心")
 st.markdown("---")
 st.info("💡 **操作提示：** 在此处填入客户机器码并选择套餐，生成带时间限制的 16 位授权码。")
 
